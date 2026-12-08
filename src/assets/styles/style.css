@@ -46,12 +46,6 @@ body {
   text-decoration: none;
   font-weight: bold;
 }
-.logotip-ssylka .logotip-kartinka {
-  width: 36px;
-  height: 36px;
-  object-fit: contain;
-  display: block;
-}
 
 .menyu ul {
   list-style: none;
@@ -88,7 +82,7 @@ body {
 }
 .pervy-ekran .setka-pervogo {
   display: grid;
-  grid-template-columns: 1.1fr 0.9fr;
+  grid-template-columns: 1fr 1fr;
   gap: 28px;
   align-items: center;
 }
@@ -179,10 +173,12 @@ body {
 
 .pravy-blok {
   width: 100%;
+  min-width: 0;
 }
 
 .ekrany-okno {
   position: relative;
+  width: 100%;
   height: 460px;
   overflow: hidden;
   border-radius: 10px;
@@ -220,30 +216,35 @@ body {
 .ekrany-naklon {
   display: flex;
   justify-content: center;
-  gap: 18px;
-  transform: rotate(-12deg) scale(1.08);
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  transform: rotate(-8deg);
   transform-origin: center;
-  padding: 0 16px;
+  padding: 0 12px;
 }
 
 .kolonka-lenta {
   display: flex;
   flex-direction: column;
-  gap: 16px;
-  width: 210px;
-  flex-shrink: 0;
+  gap: 12px;
+  flex: 0 0 165px;
+  width: 165px;
+  will-change: transform;
+  backface-visibility: hidden;
 }
 @media (max-width: 425px) {
   .kolonka-lenta {
-    width: 150px;
-    gap: 12px;
+    gap: 10px;
+    flex: 0 0 120px;
+    width: 120px;
   }
 }
 .kolonka-lenta img {
   width: 100%;
   height: auto;
   display: block;
-  border-radius: 16px;
+  border-radius: 14px;
 }
 .kolonka-lenta.kol-vverh {
   animation: lenta-vverh 24s linear infinite;
