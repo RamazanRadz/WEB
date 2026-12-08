@@ -14,7 +14,7 @@ body {
     line-height: 1.5;
 }
 
-/* shapka zakreplena  */
+/* 1. DESKTOP: zakreplennaya shapka */
 .shapka {
     position: sticky;
     top: 0;
@@ -64,18 +64,19 @@ body {
     text-decoration: underline;
 }
 
-/* osnovnoi blok  */
+/* osnovnoi blok prizhimaet podval vniz */
 .glavny-blok {
     flex: 1 0 auto;
 }
 
+/* pervyi ekran */
 .pervy-ekran {
     max-width: 1140px;
     margin: 0 auto;
     padding: 40px 20px;
 }
 
-.setka-ekrana {
+.setka-pervogo {
     display: grid;
     grid-template-columns: 1.2fr 0.8fr;
     gap: 28px;
@@ -89,11 +90,12 @@ body {
 }
 
 .levy-blok h1 {
-    font-size: 34px;
+    font-size: 36px;
     line-height: 1.2;
 }
 
-.levy-blok p {
+.levy-blok p,
+.forma-podpis {
     color: #cfc9be;
 }
 
@@ -101,7 +103,7 @@ body {
     display: flex;
     flex-direction: column;
     gap: 12px;
-    max-width: 420px;
+    max-width: 440px;
     padding: 18px;
     background-color: #1c1c24;
     border: 1px solid #32323e;
@@ -115,7 +117,7 @@ body {
 }
 
 .pole input {
-    padding: 8px 10px;
+    padding: 9px 11px;
     background-color: #121216;
     border: 1px solid #484859;
     border-radius: 4px;
@@ -124,7 +126,7 @@ body {
 
 .knopka {
     align-self: flex-start;
-    padding: 9px 18px;
+    padding: 10px 18px;
     background-color: #8f2d3b;
     color: #fff;
     border: none;
@@ -151,14 +153,79 @@ body {
 }
 
 .kartochka-kartinka {
-    width: 220px;
-    height: 160px;
+    width: 100%;
+    max-width: 240px;
+    height: auto;
     object-fit: cover;
     border-radius: 4px;
     display: block;
 }
 
-/* podval  */
+/* vtoroi ekran: polnyi cikl */
+.vtoroy-ekran {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 36px 20px 48px;
+    border-top: 1px solid #262631;
+}
+
+.setka-vtorogo {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 28px;
+    align-items: start;
+}
+
+.cikl-opisanie {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.cikl-opisanie h2 {
+    font-size: 28px;
+    line-height: 1.25;
+}
+
+.cikl-opisanie p {
+    color: #cfc9be;
+}
+
+.cikl-podblok {
+    padding: 14px 16px;
+    background-color: #1c1c24;
+    border: 1px solid #32323e;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.cikl-spisok {
+    padding: 18px;
+    background-color: #1c1c24;
+    border: 1px solid #32323e;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.napravleniya-spisok {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.napravleniya-spisok li {
+    padding: 8px 10px;
+    background-color: #121216;
+    border-radius: 4px;
+    color: #f3efe6;
+}
+
+/* podval prizhat k nizu */
 .podval {
     background-color: #1b1b22;
     border-top: 1px solid #32323e;
@@ -187,4 +254,78 @@ body {
     gap: 18px;
     flex-wrap: wrap;
     color: #cfc9be;
+}
+
+/* 2. BREAKPOINT: planshet (768px) */
+@media (max-width: 768px) {
+    .setka-pervogo,
+    .setka-vtorogo {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .levy-blok h1 {
+        font-size: 28px;
+    }
+
+    .cikl-opisanie h2 {
+        font-size: 24px;
+    }
+
+    .forma-zayavki {
+        max-width: 100%;
+    }
+
+    .podval-vnutri {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+/* 3. BREAKPOINT: mobilnyi (425px) */
+@media (max-width: 425px) {
+    .shapka-vnutri {
+        padding: 10px 14px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .menyu ul {
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .pervy-ekran,
+    .vtoroy-ekran {
+        padding: 24px 14px;
+    }
+
+    .levy-blok h1 {
+        font-size: 24px;
+    }
+
+    .cikl-opisanie h2 {
+        font-size: 21px;
+    }
+
+    .forma-zayavki,
+    .kartochka,
+    .cikl-spisok,
+    .cikl-podblok {
+        padding: 14px;
+    }
+
+    .knopka {
+        width: 100%;
+        text-align: center;
+    }
+
+    .kontakty-spisok {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .podval-vnutri {
+        padding: 16px 14px;
+    }
 }

@@ -3,37 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Porta Umbrarum</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Porta Umbrarum — Практика 5</title>
+    <link rel="stylesheet" href="src/assets/styles/style.css">
 </head>
 <body>
 
-    <!-- shapka -->
     <header class="shapka">
         <div class="shapka-vnutri">
             <a href="index.html" class="logotip-ssylka">
-                <img src="logo2.png" alt="Логотип" width="36" height="36" class="logotip-kartinka">
+                <img src="logo.png" alt="Логотип" width="36" height="36" class="logotip-kartinka">
                 <span>Porta Umbrarum</span>
             </a>
 
             <nav class="menyu">
                 <ul>
-                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="#pervy-ekran">Старт</a></li>
+                    <li><a href="#vtoroy-ekran">Цикл</a></li>
                     <li><a href="contacts.html">Контакты</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <!-- osnovnoi blok -->
+    <!-- osnovnoi kontent -->
     <main class="glavny-blok">
-        <section class="pervy-ekran">
-            <div class="setka-ekrana">
+
+        <!-- 1 ekran -->
+        <section class="pervy-ekran" id="pervy-ekran">
+            <div class="setka-pervogo">
                 <div class="levy-blok">
                     <h1>Porta Umbrarum Magna</h1>
-                    <p>Знания, стертые из истории. Реликвии, погребенные под пеплом веков. Мы открываем доступ к тому, что официальный мир объявил опасным мифом.</p>
+                    <p>Знания, стертые из истории. Реликвии, погребенные под пеплом веков. Открываем доступ к тому, что официальный мир объявил опасным мифом.</p>
 
                     <form action="#" method="post" class="forma-zayavki">
+                        <p class="forma-podpis">Оставьте контакты, и мы вызовем вас за 30 минут</p>
                         <div class="pole">
                             <label for="phone">Телефон</label>
                             <input type="tel" id="phone" name="phone" placeholder="+79666666666">
@@ -50,13 +53,47 @@
 
                 <div class="pravy-blok">
                     <div class="kartochka">
-                        <h2>Mercatus Tenebris</h2>
-                        <p>Оккультные артефакты и темные знания для избранных служителей бездны.</p>
-                        <img src="logo2.png" alt="Превью раздела" width="220" height="160" class="kartochka-kartinka">
+                        <h2>Экраны бездны</h2>
+                        <p>Прикоснитесь к наследию древних богов и переступите порог неизведанного.</p>
+                        <img src="logo.png" alt="Превью раздела" width="220" height="160" class="kartochka-kartinka">
                     </div>
                 </div>
             </div>
         </section>
+
+        <!-- vtoroi ekran: polnyi c -->
+        <section class="vtoroy-ekran" id="vtoroy-ekran">
+            <div class="setka-vtorogo">
+                <div class="cikl-opisanie">
+                    <h2>Mercatus Tenebris Aeternus</h2>
+                    <p>Полный цикл создания: от древнего замысла и архитектуры до запуска и поддержки.</p>
+
+                    <div class="cikl-podblok">
+                        <h3>Arcana Mortis Mercatus</h3>
+                        <p>Оккультные артефакты и темные знания для избранных служителей бездны.</p>
+                    </div>
+
+                    <div class="cikl-podblok">
+                        <h3>Cultus Mortis Antiquus</h3>
+                        <p>Запретные реликвии древности ждут тех, кто не боится тьмы.</p>
+                    </div>
+                </div>
+
+                <div class="cikl-spisok">
+                    <h3>Направления работы</h3>
+                    <ul class="napravleniya-spisok">
+                        <li>iOS разработка</li>
+                        <li>Android разработка</li>
+                        <li>Веб-разработка</li>
+                        <li>UI/UX дизайн</li>
+                        <li>Тестирование</li>
+                        <li>Аналитика</li>
+                        <li>Консалтинг</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
     </main>
 
     <!-- podval -->
