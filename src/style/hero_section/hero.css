@@ -1,107 +1,127 @@
-.hero-section {
-    max-width: 1124px;
-    margin: 70px auto 100px;
+.intro-block {
+  max-width: var(--container-w);
+  margin: 68px auto 96px;
+  padding: 0 16px;
 }
 
-.component-hero-section {
-    max-width: 580px;
-    margin-bottom: 48px;
+.intro-block__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(320px, 0.95fr);
+  gap: 48px;
+  align-items: start;
 }
 
-.component-hero-section h1 {
-    font-family: 'Inter', sans-serif;
-    font-weight: 700;
-    font-size: 42px;
-    color: #111827;
-    margin-bottom: 20px;
+.intro-block__content {
+  max-width: 580px;
 }
 
-.component-hero-section h1 span {
-    color: #2F69FE;
+.intro-block__title {
+  margin: 0 0 20px;
+  font-family: "Inter", sans-serif;
+  font-size: 42px;
+  line-height: 1.15;
+  font-weight: 700;
+  color: var(--text-primary);
 }
 
-.component-hero-section p {
-    font-size: 14px;
-    color: #4B5563;
-    max-width: 480px;
-    font-weight: 500;
+.intro-block__title span {
+  color: var(--accent);
 }
 
-.call-back-section {
-    background-color: #FFFFFF;
-    max-width: 560px;
-    padding: 28px 32px;
-    border-radius: 16px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+.intro-block__desc {
+  margin: 0 0 40px;
+  max-width: 480px;
+  font-size: 14px;
+  line-height: 1.55;
+  font-weight: 500;
+  color: var(--text-secondary);
 }
 
-.callback-form {
-    display: grid;
-    grid-template-columns: 1fr 1fr auto;
-    grid-template-rows: auto auto auto;
-    column-gap: 24px;
-    align-items: end;
+.request-card {
+  max-width: 560px;
+  padding: 28px 32px;
+  background-color: var(--surface-card);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(17, 24, 39, 0.06);
 }
 
-.form-title {
-    font-family: 'Inter', sans-serif;
-    font-weight: 700;
+.request-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) auto;
+  gap: 18px 24px;
+  align-items: end;
+}
+
+.request-form__heading {
+  grid-column: 1 / -1;
+  margin: 0 0 4px;
+  max-width: 390px;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 1.35;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.request-form__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.request-form__field label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+.request-form__field input {
+  width: 100%;
+  padding: 8px 0;
+  border: none;
+  border-bottom: 1px solid var(--border-subtle);
+  background: transparent;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.request-form__field input:focus {
+  border-bottom-color: var(--accent);
+}
+
+.request-form__submit {
+  padding: 12px 22px;
+  border: none;
+  border-radius: 8px;
+  background-color: var(--accent);
+  color: #ffffff;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.15s ease;
+}
+
+.request-form__submit:hover {
+  background-color: var(--accent-hover);
+}
+
+@media (max-width: 900px) {
+  .intro-block__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .request-form {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .request-form__submit {
     grid-column: 1 / -1;
-    font-size: 16px;
-    color: #111827;
-    margin-bottom: 20px;
-    max-width: 380px;
-}
-
-.callback-form label[for="phone"] {
-    grid-column: 1;
-    grid-row: 2;
-    font-size: 12px;
-    font-weight: 500;
-    color: #6B7280;
-    margin-bottom: 6px;
-}
-
-.callback-form label[for="fullname"] {
-    grid-column: 2;
-    grid-row: 2;
-    font-size: 12px;
-    font-weight: 500;
-    color: #6B7280;
-    margin-bottom: 6px;
-}
-
-.callback-form input {
-    border: none;
-    border-bottom: 1px solid #D1D5DB;
-    padding: 8px 0;
-    font-size: 14px;
-    font-weight: 500;
-    font-family: inherit;
-    color: #111827;
-    width: 100%;
-}
-
-.callback-form input#phone {
-    grid-column: 1;
-    grid-row: 3;
-}
-
-.callback-form input#fullname {
-    grid-column: 2;
-    grid-row: 3;
-}
-
-.callback-form button {
-    font-family: inherit;
-    grid-column: 3;
-    grid-row: 2 / 4;
-    background-color: #2F69FE;
-    color: #FFFFFF;
-    border: none;
-    border-radius: 8px;
-    padding: 12px 20px;
-    font-size: 13px;
-    font-weight: 700;
-    max-width: 120px;
+    justify-self: start;
+  }
 }

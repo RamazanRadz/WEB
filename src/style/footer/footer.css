@@ -1,62 +1,65 @@
-footer {
-    flex-shrink: 0;
-    width: 100%;
-    max-width: 1124px;
-    margin: 0 auto 24px;
-    padding: 36px 48px 28px;
-    background-color: #111522;
-    color: #FFFFFF;
-    border-radius: 16px;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
+.bottom-bar {
+  flex-shrink: 0;
+  width: 100%;
+  padding: 0 16px 24px;
 }
 
-footer h2 {
-    font-family: 'Inter', sans-serif;
-    font-size: 24px;
-    font-weight: 700;
-    color: #FFFFFF;
-    margin-bottom: 36px;
+.bottom-bar__inner {
+  max-width: var(--container-w);
+  margin: 0 auto;
+  padding: 36px 48px 28px;
+  background-color: var(--surface-footer);
+  color: #ffffff;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
 }
 
-.footer-contacts {
-    width: 100%;
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 24px;
-    margin-bottom: 40px;
+.bottom-bar__title {
+  margin: 0 0 36px;
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #ffffff;
 }
 
-.footer-contacts li {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
+.bottom-bar__grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+  margin-bottom: 40px;
 }
 
-.footer-label {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    font-size: 13px;
-    font-weight: 500;
-    color: #7D8597;
+.bottom-bar__grid li {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
 }
 
-.footer-contacts li a,
-.footer-contacts li .footer-value {
-    font-size: 15px;
-    font-weight: 700;
-    color: #FFFFFF;
+.bottom-bar__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #7d8597;
 }
 
-.footer-bottom {
-    font-size: 12px;
-    font-weight: 400;
-    color: #9CA3AF;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
+.bottom-bar__grid a,
+.bottom-bar__value {
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.bottom-bar__copy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 400;
+  color: #9ca3af;
 }

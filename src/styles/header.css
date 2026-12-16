@@ -1,4 +1,4 @@
-.site-top {
+.top-bar {
   position: sticky;
   top: 20px;
   z-index: 20;
@@ -7,12 +7,12 @@
   margin-top: 20px;
 }
 
-.site-top__container {
-  max-width: var(--wrapper-width);
+.top-bar__inner {
+  max-width: var(--container-w);
   min-height: 56px;
   margin: 0 auto;
   padding: 8px 28px;
-  background-color: var(--card-bg);
+  background-color: var(--surface-card);
   border-radius: 12px;
   box-shadow: 0 4px 20px rgba(17, 24, 39, 0.06);
   display: flex;
@@ -21,56 +21,56 @@
   gap: 24px;
 }
 
-.site-top__nav-group {
+.top-bar__left {
   display: flex;
   align-items: center;
   gap: 56px;
 }
 
-.site-brand {
+.brand-logo {
   display: inline-flex;
   align-items: center;
   gap: 10px;
   font-family: "Inter", sans-serif;
   font-size: 16px;
   font-weight: 700;
-  color: var(--brand-blue);
+  color: var(--accent);
 }
 
-.site-brand__icon {
+.brand-logo__img {
   height: 28px;
   width: auto;
   object-fit: contain;
 }
 
-.primary-nav__items {
+.main-nav__list {
   display: flex;
   align-items: center;
   gap: 28px;
 }
 
-.primary-nav__items a {
+.main-nav__list a {
   font-size: 13px;
   font-weight: 500;
   color: #1f2937;
   transition: color 0.15s ease;
 }
 
-.primary-nav__items a:hover {
-  color: var(--brand-blue);
+.main-nav__list a:hover {
+  color: var(--accent);
 }
 
-.site-top__quick-contacts {
+.top-bar__contacts {
   display: flex;
   align-items: center;
   gap: 28px;
 }
 
-.quick-contact {
+.contact-link {
   display: inline-flex;
   align-items: center;
   gap: 8px;
   font-size: 13px;
   font-weight: 500;
-  color: var(--brand-blue);
+  color: var(--accent);
 }
