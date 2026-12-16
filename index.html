@@ -1,81 +1,129 @@
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Porta Umbrarum</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Практика 4 — Главная страница</title>
+  <link rel="stylesheet" href="src/styles/main.css" />
 </head>
 <body>
+  <header class="site-top">
+    <div class="site-top__container">
+      <div class="site-top__nav-group">
+        <a class="site-brand" href="index.html">
+          <img src="logo2.png" alt="Логотип" class="site-brand__icon" />
+          <span>Платформа</span>
+        </a>
+        <nav class="primary-nav" aria-label="Навигация по разделам">
+          <ul class="primary-nav__items">
+            <li><a href="#intro">Главная</a></li>
+            <li><a href="#lead-form">Заявка</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+          </ul>
+        </nav>
+      </div>
 
-    <!-- shapka -->
-    <header class="shapka">
-        <div class="shapka-vnutri">
-            <a href="index.html" class="logotip-ssylka">
-                <img src="logo2.png" alt="Логотип" width="36" height="36" class="logotip-kartinka">
-                <span>Porta Umbrarum</span>
-            </a>
+      <div class="site-top__quick-contacts">
+        <a href="tel:+79991234567" class="quick-contact">
+          <img src="src/img/phone.svg" alt="" width="16" height="16" />
+          <span>+7 (999) 123-45-67</span>
+        </a>
+        <a href="mailto:support@example.ru" class="quick-contact">
+          <img src="src/img/mail.svg" alt="" width="16" height="16" />
+          <span>support@example.ru</span>
+        </a>
+      </div>
+    </div>
+  </header>
 
-            <nav class="menyu">
-                <ul>
-                    <li><a href="index.html">Главная</a></li>
-                    <li><a href="contacts.html">Контакты</a></li>
-                </ul>
-            </nav>
+  <main class="main-content">
+    <section id="intro" class="hero-block">
+      <div class="hero-block__layout">
+        <div class="hero-block__text">
+          <h1 class="hero-block__heading">
+            Надёжные инструменты для <span>веб-проектов</span>
+          </h1>
+          <p class="hero-block__lead">
+            Проектируем адаптивные интерфейсы, настраиваем удобную навигацию и
+            помогаем быстрее запускать клиентские сервисы.
+          </p>
         </div>
-    </header>
 
-    <!-- osnovnoi blok -->
-    <main class="glavny-blok">
-        <section class="pervy-ekran">
-            <div class="setka-ekrana">
-                <div class="levy-blok">
-                    <h1>Porta Umbrarum Magna</h1>
-                    <p>Знания, стертые из истории. Реликвии, погребенные под пеплом веков. Мы открываем доступ к тому, что официальный мир объявил опасным мифом.</p>
+        <div id="lead-form" class="callback-box">
+          <form class="callback-form" action="#" method="post">
+            <p class="callback-form__caption">Оставьте заявку — перезвоним в ближайшее время</p>
 
-                    <form action="#" method="post" class="forma-zayavki">
-                        <div class="pole">
-                            <label for="phone">Телефон</label>
-                            <input type="tel" id="phone" name="phone" placeholder="+79666666666">
-                        </div>
-
-                        <div class="pole">
-                            <label for="name">Имя</label>
-                            <input type="text" id="name" name="name" placeholder="Введите имя">
-                        </div>
-
-                        <button type="submit" class="knopka">Отправить</button>
-                    </form>
-                </div>
-
-                <div class="pravy-blok">
-                    <div class="kartochka">
-                        <h2>Mercatus Tenebris</h2>
-                        <p>Оккультные артефакты и темные знания для избранных служителей бездны.</p>
-                        <img src="logo2.png" alt="Превью раздела" width="220" height="160" class="kartochka-kartinka">
-                    </div>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <!-- podval -->
-    <footer class="podval">
-        <div class="podval-vnutri">
-            <div class="podval-tekst">
-                <h3>Связь с нами</h3>
-                <p>Мы всегда рады вашей жертве</p>
+            <div class="callback-form__group">
+              <label for="client-phone">Номер телефона</label>
+              <input
+                id="client-phone"
+                name="phone"
+                type="tel"
+                placeholder="+7 (___) ___-__-__"
+                required
+              />
             </div>
 
-            <ul class="kontakty-spisok">
-                <li>Продажа души</li>
-                <li>+79666666666</li>
-                <li>Anticrist@godlox.devilrulit.ru</li>
-            </ul>
+            <div class="callback-form__group">
+              <label for="client-name">Имя</label>
+              <input
+                id="client-name"
+                name="fullname"
+                type="text"
+                placeholder="Как к вам обращаться"
+                required
+              />
+            </div>
 
-            <p class="prava">Все права защищены</p>
+            <button type="submit" class="callback-form__btn">Отправить</button>
+          </form>
         </div>
-    </footer>
+      </div>
+    </section>
+  </main>
 
+  <footer class="site-footer">
+    <div class="site-footer__container">
+      <h2 class="site-footer__heading">Контакты</h2>
+
+      <ul class="site-footer__grid">
+        <li>
+          <span class="site-footer__label">
+            <img src="src/img/footer_phone.svg" alt="" width="16" height="16" />
+            Телефон
+          </span>
+          <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+        </li>
+
+        <li>
+          <span class="site-footer__label">
+            <img src="src/img/footer_mail.svg" alt="" width="16" height="16" />
+            E-mail
+          </span>
+          <a href="mailto:support@example.ru">support@example.ru</a>
+        </li>
+
+        <li>
+          <span class="site-footer__label">
+            <img src="src/img/footer_address.svg" alt="" width="16" height="16" />
+            Адрес
+          </span>
+          <span class="site-footer__text">г. Москва, ул. Лесная, 12</span>
+        </li>
+
+        <li>
+          <span class="site-footer__label">
+            <img src="src/img/document_outline_24.png" alt="" width="16" height="16" />
+            Информация
+          </span>
+          <a href="contacts.html">Страница контактов</a>
+        </li>
+      </ul>
+
+      <div class="site-footer__bottom">
+        <span>© 2026 Учебный проект</span>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
