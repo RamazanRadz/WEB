@@ -1,265 +1,255 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Porta Umbrarum — Практика 3</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Studio — Mobile &amp; Web Development</title>
 </head>
 <body>
-
-    <!--shapka-->
-    <header class="shapka-saita">
-        <img src="logo.png" alt="Логотип компании" style="width: 100%; height: auto; display: block;">
-        <nav class="glavnoe-menu">
-            <ul>
-                <li><a href="index.html">Главная</a></li>
-                <li><a href="contacts.html">Контакты</a></li>
+    <header class="page-header">
+        <nav class="primary-nav" aria-label="Main navigation">
+            <a class="brand-logo" href="index.html">IT WEBSITE</a>
+            <ul class="primary-nav-list">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#media">Media</a></li>
+                <li><a href="#cases">Cases</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contacts">Contacts</a></li>
             </ul>
         </nav>
+        <div class="header-contact-bar">
+            <img src="img/phone.svg" alt="Phone icon" width="16">
+            <a href="tel:+71111111111">+7 (111) 111-11-11</a>
+            <img src="img/mail.svg" alt="Email icon" width="16">
+            <a href="mailto:company@mail.com">company@mail.com</a>
+        </div>
     </header>
 
     <hr>
 
-    <main class="osnovnoi-kontent">
-
-        <!--geroi-->
-        <section class="sekciya-geroya">
-            <div class="levyi-stolbec">
-                <h1>Porta Umbrarum Magna</h1>
-                <p>Знания, стертые из истории. Мобильные порталы и веб-ритуалы любой сложности для тех, кто не боится тьмы.</p>
-                <form class="forma-prizyva" action="#" method="post">
-                    <p>Оставьте контакты, и мы вызовем вас за 30 минут</p>
-                    <label for="phone-ritual">Телефон</label>
-                    <input type="tel" id="phone-ritual" name="phone-ritual">
-                    <label for="name-cultist">Имя</label>
-                    <input type="text" id="name-cultist" name="name-cultist">
-                    <button type="submit">Отправить</button>
+    <main class="page-main">
+        <section class="hero-block" id="media">
+            <div class="hero-intro">
+                <h1>Development of mobile applications and web services of any complexity</h1>
+                <p>We create mobile applications for iOS that transfer your business to mobile applications of your customers' devices</p>
+            </div>
+            <div class="callback-box">
+                <form class="callback-form" action="#" method="post">
+                    <p class="callback-heading">Leave your contacts and we will call you back within 30 minutes</p>
+                    <label for="callback-phone">Phone number</label>
+                    <input type="tel" id="callback-phone" name="phone" placeholder="+7 (111) 111-11-11" required>
+                    <label for="callback-name">Full name</label>
+                    <input type="text" id="callback-name" name="fullname" placeholder="Full name" required>
+                    <button type="submit">Get consultation</button>
                 </form>
             </div>
-            <aside class="bokovoi-ekran">
-                <h2>Экраны бездны</h2>
-                <p>Примеры темных интерфейсов из глубины веков.</p>
-                <img src="logo.png" alt="Скриншот портала 1" width="250">
-                <img src="logo.png" alt="Скриншот портала 2" width="250">
-            </aside>
         </section>
 
         <hr>
 
-        <!--polnyi cikl-->
-        <section class="sekciya-cikla">
-            <div class="opisanie-cikla">
-                <h2>Mercatus Tenebris Aeternus</h2>
-                <p>Полный цикл создания: от древнего замысла и архитектуры до запуска и вечной поддержки.</p>
-                <h3>Arcana Mortis Mercatus</h3>
-                <p>Оккультные артефакты и темные знания для избранных служителей бездны.</p>
-                <h4>Cultus Mortis Antiquus</h4>
-                <p>Запретные реликвии древности ждут тех, кто не боится тьмы.</p>
+        <section class="tech-services-block" id="services">
+            <div class="stack-overview">
+                <h2>Full development cycle</h2>
+                <p>We use proven technologies</p>
+                <h3>Web</h3>
+                <p>PHP / Javascript / Node.JS / Web Socket / Socket.io / Vue.js / Nuxt / MySQL / Laravel / GO lang / django / Python</p>
+                <h3>Mobile</h3>
+                <p>Swift / Kotlin / Alamofire / Firebase / CoreData / Room / Realm / Coroutine / RxJava / RxSwift / Unit Test / Navigation</p>
             </div>
-            <div class="spisok-napravlenii">
-                <h3>Направления обрядов</h3>
-                <ul>
-                    <li>iOS разработка</li>
-                    <li>Android разработка</li>
-                    <li>Веб-разработка</li>
-                    <li>UI/UX дизайн</li>
-                    <li>Тестирование</li>
-                    <li>Аналитика</li>
-                    <li>Консалтинг</li>
-                </ul>
-            </div>
+            <ul class="services-directory">
+                <li class="service-card"><a href="#">iOS development</a></li>
+                <li class="service-card"><a href="#">Android development</a></li>
+                <li class="service-card"><a href="#">Web development</a></li>
+                <li class="service-card"><a href="#">UI/UX design</a></li>
+                <li class="service-card"><a href="#">Testing</a></li>
+                <li class="service-card"><a href="#">Launch</a></li>
+                <li class="service-card"><a href="#">IT consulting</a></li>
+            </ul>
         </section>
 
         <hr>
 
-        <!--otrasli-->
-        <section class="sekciya-otraslei">
-            <h2>Более 100 проектов в 15 отраслях</h2>
-            <p>Опыт работы в светских и запретных сферах.</p>
-            <div class="spiski-otraslei">
-                <ul>
-                    <li>E-commerce</li>
-                    <li>Финтех</li>
-                    <li>Медиа</li>
-                    <li>Строительство</li>
-                    <li>Туризм</li>
-                </ul>
-                <ul>
-                    <li>Образование</li>
-                    <li>Логистика</li>
-                    <li>Здравоохранение</li>
-                    <li>Недвижимость</li>
-                    <li>Рестораны</li>
-                </ul>
-                <ul>
-                    <li>IT и связь</li>
-                    <li>Ритейл</li>
-                    <li>Продажа души</li>
-                    <li>Религия</li>
-                    <li>Порталы</li>
-                </ul>
-            </div>
+        <section class="industries-block">
+            <h2>Developed more than 100 projects in 15 industries</h2>
+            <p>Experience across commercial, public, and digital consumer products.</p>
+            <ul class="industries-grid">
+                <li class="industry-tag"><a href="#">Social media</a></li>
+                <li class="industry-tag"><a href="#">Fitness and sport</a></li>
+                <li class="industry-tag"><a href="#">Bank</a></li>
+                <li class="industry-tag"><a href="#">Construction</a></li>
+                <li class="industry-tag"><a href="#">Game project</a></li>
+                <li class="industry-tag"><a href="#">Education</a></li>
+                <li class="industry-tag"><a href="#">Auto, transport</a></li>
+                <li class="industry-tag"><a href="#">Medicine, health</a></li>
+                <li class="industry-tag"><a href="#">Restaurants, food delivery</a></li>
+                <li class="industry-tag"><a href="#">Marketplaces</a></li>
+                <li class="industry-tag"><a href="#">AR technology</a></li>
+                <li class="industry-tag"><a href="#">TV series</a></li>
+                <li class="industry-tag"><a href="#">Startups</a></li>
+                <li class="industry-tag"><a href="#">Religion</a></li>
+                <li class="industry-tag"><a href="#">Online courses</a></li>
+            </ul>
         </section>
 
         <hr>
 
-        <!--proekty-->
-        <section class="sekciya-proektov">
-            <h2>Проекты, которыми мы гордимся</h2>
-            <p>Реликвии, погребенные под пеплом веков, теперь в сети.</p>
-            <div class="filtry-proektov">
-                <ul>
-                    <li>Все</li>
-                    <li>Образование</li>
-                    <li>Здравоохранение</li>
-                    <li>Финтех</li>
-                    <li>E-commerce</li>
-                    <li>Соцсети</li>
-                    <li>Медиа</li>
+        <section class="portfolio-block" id="cases">
+            <h2>Projects we are proud of</h2>
+            <p>Our software development company is truly proud of the wonderful clients we have worked with. We enjoy a long-term partnership</p>
+            <div class="clients-switcher">
+                <ul class="client-tabs-list">
+                    <li class="client-tab"><a href="#">I-teka</a></li>
+                    <li class="client-tab"><a href="#">Dauletten</a></li>
+                    <li class="client-tab"><a href="#">Guru Bosch</a></li>
+                    <li class="client-tab"><a href="#">Santo</a></li>
+                    <li class="client-tab"><a href="#">Home Credit Bank</a></li>
+                    <li class="client-tab"><a href="#">BI Partners</a></li>
+                    <li class="client-tab"><a href="#">Europharma</a></li>
                 </ul>
+                <button type="button">View 100 more projects</button>
             </div>
-            <article class="kartochka-proekta">
-                <div class="dannye-proekta">
-                    <h3>I-teka</h3>
-                    <p>Приложение для поиска темных сервисов и общения избранных.</p>
-                    <ul>
-                        <li>400K+ душ</li>
-                        <li>200 000+ ритуалов</li>
-                        <li><a href="https://example.com">Перейти в портал</a></li>
-                    </ul>
-                </div>
-                <div class="kartinka-proekta">
-                    <img src="logo.png" alt="Проект I-teka" width="300">
-                </div>
+            <article class="case-spotlight">
+                <h3>I-teka</h3>
+                <p>The application is designed to search for drugs by availability in pharmacies in cities. During quarantine, the application helped many people, which gives more value</p>
+                <h4>Business analysis / iOS / Android / QA / UI/UX Design</h4>
+                <img src="img/i-teka.png" alt="I-teka mobile app preview" width="400">
+                <ul class="case-metrics">
+                    <li>Kazakhstan Medicine</li>
+                    <li>400% User Growth</li>
+                    <li>+ 200 000 Active Users</li>
+                </ul>
             </article>
         </section>
 
         <hr>
 
-        <!--obsuzhdenie-->
-        <section class="sekciya-obsuzhdeniya">
-            <div class="tekst-obsuzhdeniya">
-                <h2>Обсудим ваш проект</h2>
-                <p>Напишите нам, и мы оценим задачу и нужную жертву.</p>
-            </div>
-            <form class="forma-obsuzhdeniya" action="#" method="post">
-                <label for="phone-discuss">Телефон</label>
-                <input type="tel" id="phone-discuss" name="phone-discuss">
-                <label for="email-discuss">Email</label>
-                <input type="email" id="email-discuss" name="email-discuss">
-                <button type="submit">Отправить</button>
-            </form>
-        </section>
-
-        <hr>
-
-        <!--etapy-->
-        <section class="sekciya-etapov">
-            <h2>Этапы разработки</h2>
-            <p>Шаги, через которые проходит каждый проект.</p>
-            <div class="setka-etapov">
-                <article class="kartochka-etapa">
-                    <h3>Анализ</h3>
-                    <p>Изучаем свитки требований и задачи.</p>
-                </article>
-                <article class="kartochka-etapa">
-                    <h3>Дизайн</h3>
-                    <p>Рисуем схемы, макеты и интерфейсы.</p>
-                </article>
-                <article class="kartochka-etapa">
-                    <h3>Разработка</h3>
-                    <p>Собираем код, логику и базы данных.</p>
-                </article>
-                <article class="kartochka-etapa">
-                    <h3>Тестирование</h3>
-                    <p>Ловим баги и проклятия до запуска.</p>
-                </article>
-                <article class="kartochka-etapa">
-                    <h3>Запуск</h3>
-                    <p>Выкатываем проект в продакшн.</p>
-                </article>
-                <article class="kartochka-etapa">
-                    <h3>Поддержка</h3>
-                    <p>Следим за стабильностью и обновлениями.</p>
-                </article>
-            </div>
-        </section>
-
-        <hr>
-
-        <!--komanda-->
-        <section class="sekciya-komandy">
-            <div class="opisanie-komandy">
-                <h2>Наша команда</h2>
-                <p>Служители кода, дизайна и аналитики.</p>
-                <ul>
-                    <li>28 человек</li>
-                    <li>+100 проектов</li>
-                    <li>7 лет в деле</li>
+        <section class="project-inquiry-block">
+            <div class="inquiry-summary">
+                <h2>Let's discuss <br> Your project</h2>
+                <p>Let's figure out how to create an effective application, its cost and terms of its development</p>
+                <ul class="inquiry-highlights">
+                    <li>Scope and architecture estimate</li>
+                    <li>Transparent timeline breakdown</li>
                 </ul>
             </div>
-            <div class="foto-komandy">
-                <img src="logo.png" alt="Команда проекта" width="320">
+            <div class="inquiry-form-box">
+                <form class="project-inquiry-form" action="#" method="post">
+                    <label for="inquiry-phone">Best phone number</label>
+                    <input id="inquiry-phone" name="inquiry-phone" type="tel" placeholder="+7 (702) 517-11-98" required>
+                    <label for="inquiry-name">Full name</label>
+                    <input id="inquiry-name" name="inquiry-name" type="text" placeholder="Ivan Ivanov" required>
+                    <button type="submit">Discuss the project</button>
+                </form>
             </div>
         </section>
 
         <hr>
 
-        <!--kniga-->
-        <section class="sekciya-knigi">
-            <form class="forma-knigi" action="#" method="post">
-                <h2>Получите книгу бесплатно</h2>
-                <p>Оставьте контакты, чтобы забрать древний трактат.</p>
-                <label for="name-book">Имя</label>
-                <input type="text" id="name-book" name="name-book">
-                <label for="email-book">Email</label>
-                <input type="email" id="email-book" name="email-book">
-                <button type="submit">Забрать книгу</button>
-            </form>
-            <div class="oblozhka-knigi">
-                <img src="logo.png" alt="Обложка книги" width="220">
+        <section class="workflow-stages-block">
+            <h2>Workflow stages</h2>
+            <p>Step-by-step product delivery from discovery to long-term maintenance.</p>
+            <div class="stages-list">
+                <article class="stage-card">
+                    <h3>Analysis</h3>
+                    <p>We write technical specifications for development, taking into account the business processes and technologies of the customer and the needs of users.</p>
+                </article>
+                <article class="stage-card">
+                    <h3>Design</h3>
+                    <p>We adapt the customer's corporate identity to the platform guidelines. We draw convenient and understandable interfaces.</p>
+                </article>
+                <article class="stage-card">
+                    <h3>Development</h3>
+                    <p>We create an extensible architecture, write clean and stable code. We integrate with customer technologies.</p>
+                </article>
+                <article class="stage-card">
+                    <h3>Testing</h3>
+                    <p>We carry out testing and do bug fixes. We adapt the application to different phone resolutions</p>
+                </article>
+                <article class="stage-card">
+                    <h3>Launching</h3>
+                    <p>We design the application page and publish it in the App Store and Google Play stores.</p>
+                </article>
+                <article class="stage-card">
+                    <h3>Support</h3>
+                    <p>We monitor the stability of the application, update it for new devices and versions of iOS and Android.</p>
+                </article>
             </div>
         </section>
 
         <hr>
 
-        <!--faq-->
-        <section class="sekciya-faq">
+        <section class="team-block">
+            <div class="team-details">
+                <h2>Our team</h2>
+                <p>Thousands is a full-cycle digital production company with its own product analytics, design, web and mobile development.</p>
+                <ul class="team-metrics">
+                    <li>28 team members</li>
+                    <li>+100 projects</li>
+                    <li>7 years in IT sphere</li>
+                </ul>
+                <p>All the necessary specialities - from a designer to a tester - are on our staff. We hire the best specialists in the market. It's expensive but worth it</p>
+                <img src="img/our_team.jpg" alt="Our team members" width="600">
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="ebook-block">
+            <h2>Get the book for free by leaving your contacts</h2>
+            <p>Practical guide to avoiding common pitfalls in mobile product development.</p>
+            <div class="ebook-signup">
+                <form class="ebook-form" action="#" method="post">
+                    <label for="ebook-phone">Phone number</label>
+                    <input type="tel" id="ebook-phone" name="ebook-phone" placeholder="+7 (111) 111-11-11" required>
+                    <label for="ebook-name">Your full name</label>
+                    <input type="text" id="ebook-name" name="ebook-name" placeholder="Your full name" required>
+                    <label for="ebook-email">Email</label>
+                    <input type="email" id="ebook-email" name="ebook-email" placeholder="mail@mail.com" required>
+                    <button type="submit">Send me ebook to my mail</button>
+                </form>
+                <img src="img/book.jpg" alt="10 mistakes in mobile app development book cover" width="300">
+            </div>
+        </section>
+
+        <hr>
+
+        <section class="faq-block" id="faq">
             <h2>FAQ</h2>
-            <p>Частые вопросы перед началом работы.</p>
-            <div class="spisok-faq">
-                <article class="vopros-faq">
-                    <h3>Сколько стоит приложение?</h3>
-                    <p>Зависит от сложности и объема задач.</p>
-                </article>
-                <article class="vopros-faq">
-                    <h3>Как защищаете данные?</h3>
-                    <p>Подписываем соглашение и бережем тайны.</p>
-                </article>
-                <article class="vopros-faq">
-                    <h3>Есть ли поддержка после релиза?</h3>
-                    <p>Да, помогаем с обновлениями и исправлениями.</p>
-                </article>
-            </div>
+            <p>Answers to frequent questions about budgets, timelines, and NDA protection.</p>
+            <article class="faq-entry">
+                <h3>What is the cost of a mobile application?</h3>
+                <p>Development terms directly depend on the requirements for the mobile application, the characteristics of the company, as well as the wishes of the customer.</p>
+            </article>
+            <article class="faq-entry">
+                <h3>How long will development take?</h3>
+                <p>Average development time from start to finished application: Medium projects up to 3 months. Large projects about 4-6 months.</p>
+            </article>
+            <article class="faq-entry">
+                <h3>I will not tell my idea, do you guarantee confidentiality?</h3>
+                <p>Yes, we guarantee full confidentiality of your data and ideas.</p>
+            </article>
         </section>
-
     </main>
 
     <hr>
 
-    <!--Podval-->
-    <footer class="podval-saita">
-        <!--zagolovok footer-->
-        <h3>Связь с нами</h3>
-        <p>Мы всегда рады вашей жертве</p>
-        <hr>
-        <!--kontakt-->
-        <ul class="spisok-kontaktov">
-            <li>Продажа души</li>
-            <li>+79666666666</li>
-            <li>Anticrist@godlox.devilrulit.ru</li>
+    <footer class="page-footer" id="contacts">
+        <h2>IT Website</h2>
+        <ul class="footer-contact-list">
+            <li>
+                <img src="img/footer_phone.svg" alt="Phone icon" width="16">
+                <a href="tel:+77783859026">+7 (778) 385 90 26</a>
+            </li>
+            <li>
+                <img src="img/footer_mail.svg" alt="Mail icon" width="16">
+                <a href="mailto:company@mail.com">mail@mail.com</a>
+            </li>
+            <li>
+                <img src="img/footer_address.svg" alt="Address icon" width="16">
+                <a href="#">City city, street st. 90</a>
+            </li>
         </ul>
-        <p>Все права защищены</p>
+        <p>We work throughout world</p>
     </footer>
-
 </body>
 </html>
