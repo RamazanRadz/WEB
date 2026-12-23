@@ -2,53 +2,795 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Главная страница</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Website - Главная</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <img src="logo.png" alt="Логотип компании" style="width: 100%; height: auto; display: block;">
-        <nav>
-            <ul>
-                <li><a href="index.html">Главная</a></li>
-                <li><a href="contacts.html">Контакты</a></li>
-            </ul>
-        </nav>
-    </header>
+    <div class="topbar-wrap">
+        <div class="topbar-inner">
+            <header class="topbar">
+                <button class="drawer-trigger" aria-label="Открыть меню">
+                    <img src="img/ico/burger.svg" alt="Меню">
+                </button>
 
-    <main>
-        <h1>Porta Umbrarum Magna</h1>
+                <div class="brand-mark">
+                    <a href="index.html">IT WEBSITE</a>
+                </div>
 
-        <p>Знания, стертые из истории. Реликвии, погребенные под пеплом веков. Мы открываем доступ к тому, что официальный мир объявил опасным мифом. Прикоснитесь к наследию древних богов и переступите порог неизведанного вместе с нами.</p>
+                <nav class="primary-nav">
+                    <ul class="primary-nav-list">
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#team">Media</a></li>
+                        <li><a href="#cases">Cases</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contacts">Contacts</a></li>
+                    </ul>
+                </nav>
 
-        <h2>Mercatus Tenebris Aeternus</h3>
+                <div class="topbar-channels">
+                    <div class="channel-entry">
+                        <img src="img/ico/phone.svg" alt="Phone">
+                        <div class="phone-group">
+                            <a href="tel:+71111111111">+7 (111) 111 11 11</a>
+                            <a href="tel:+71111111111">+7 (111) 111 11 11</a>
+                        </div>
+                    </div>
+                    <div class="channel-entry">
+                        <img src="img/ico/mail.svg" alt="Mail">
+                        <a href="mailto:itcompany@mail.com">itcompany@mail.com</a>
+                    </div>
+                </div>
+            </header>
+        </div>
+    </div>
 
-        <h4>Arcana Mortis Mercatus</h4>
+    <div class="nav-drawer">
+        <div class="nav-drawer-top">
+            <button class="nav-drawer-dismiss" aria-label="Закрыть меню">
+                <img src="img/ico/cross.svg" alt="Закрыть">
+            </button>
+        </div>
 
-        <p>Оккультные артефакты и темные знания для избранных служителей бездны.</p>
+        <div class="nav-drawer-body">
+            <div class="nav-drawer-brand">
+                <a href="index.html">IT WEBSITE</a>
+            </div>
 
-        <h3> Cultus Mortis Antiquus </h3>
+            <nav class="drawer-nav-wrap">
+                <ul class="drawer-nav-list">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#team">Media</a></li>
+                    <li><a href="#cases">Cases</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#contacts">Contacts</a></li>
+                </ul>
+            </nav>
 
-        <p> Запретные реликвии древности ждут тех, кто не боится тьмы </p>
-        
+            <div class="nav-drawer-channels">
+                <div class="channel-entry">
+                    <img src="img/ico/phone.svg" alt="Phone">
+                    <a href="tel:+71111111111">+7 (111) 111 11 11</a>
+                </div>
+                <div class="channel-entry">
+                    <img src="img/ico/phone.svg" alt="Phone">
+                    <a href="tel:+71111111111">+7 (111) 111 11 11</a>
+                </div>
+                <div class="channel-entry">
+                    <img src="img/ico/mail.svg" alt="Mail">
+                    <a href="mailto:itcompany@mail.com">itcompany@mail.com</a>
+                </div>
+            </div>
+        </div>
+    </div>
 
-        <hr>
+    <main class="page-main">
+        <section class="banner-band">
+            <div class="banner-stage">
+                <div class="banner-column-left">
+                    <div class="banner-copy">
+                        <h1 class="banner-heading">
+                            Development of <span class="accent-word">mobile</span><br class="desktop-br">
+                            <span class="accent-word">applications</span> and <span class="accent-word">web services</span> of<br class="desktop-br">
+                            any complexity
+                        </h1>
+                        <p class="banner-lead">
+                            We create mobile applications for iOS, Android that transfer your business to mobile applications of your customers' devices
+                        </p>
+                    </div>
+
+                    <div class="quick-lead-box">
+                        <p class="lead-box-heading">Leave your contacts and we will call you back<br class="desktop-br"> within 30 minutes</p>
+
+                        <form class="quick-lead-form" action="#">
+                            <div class="field-block">
+                                <label for="heroTelInput">Phone number</label>
+                                <div class="phone-input-shell">
+                                    <span class="region-badge">🇰🇿</span>
+                                    <input type="tel" id="heroTelInput" name="phone" placeholder="+7 (111) 111-11-11">
+                                </div>
+                            </div>
+
+                            <div class="field-block">
+                                <label for="heroNameInput">Full name</label>
+                                <input type="text" id="heroNameInput" name="fullname" placeholder="Иван Иванов">
+                            </div>
+
+                            <button type="submit" class="action-btn">Get consultation</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="banner-column-right">
+                    <div class="device-marquee">
+                        <div class="marquee-lane marquee-lane-primary">
+                            <div class="marquee-track">
+                                <div class="marquee-batch">
+                                    <img src="img/mockups/левый верхний.jpg" alt="Мокап 1">
+                                    <img class="slide-spotlight" src="img/mockups/левый средний.jpg" alt="Мокап 2">
+                                    <img src="img/mockups/левый нижний.jpg" alt="Мокап 3">
+                                </div>
+                                <div class="marquee-batch" aria-hidden="true">
+                                    <img src="img/mockups/левый верхний.jpg" alt="">
+                                    <img class="slide-spotlight" src="img/mockups/левый средний.jpg" alt="">
+                                    <img src="img/mockups/левый нижний.jpg" alt="">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="marquee-lane marquee-lane-secondary">
+                            <div class="marquee-track">
+                                <div class="marquee-batch">
+                                    <img src="img/mockups/правый верхний.jpg" alt="Мокап 4">
+                                    <img src="img/mockups/праввый средний.jpg" alt="Мокап 5">
+                                    <img src="img/mockups/правый нижний.jpg" alt="Мокап 6">
+                                </div>
+                                <div class="marquee-batch" aria-hidden="true">
+                                    <img src="img/mockups/правый верхний.jpg" alt="">
+                                    <img src="img/mockups/праввый средний.jpg" alt="">
+                                    <img src="img/mockups/правый нижний.jpg" alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="capabilities-band" id="services">
+            <div class="capabilities-stage">
+                <div class="capabilities-layout">
+                    <div class="capabilities-main">
+                        <div class="capabilities-intro">
+                            <h2 class="capabilities-heading">Full development cycle</h2>
+                            <p class="capabilities-caption">We use proven technologies</p>
+                        </div>
+
+                        <div class="stack-list">
+                            <div class="stack-entry">
+                                <h3 class="stack-entry-title">Web</h3>
+                                <p class="stack-entry-items">
+                                    PHP <span class="sep">/</span> Javascript <span class="sep">/</span> Node.JS <span class="sep">/</span> Web Socket <span class="sep">/</span> Socket.io <span class="sep">/</span> Vue.js<span class="sep">/</span> Nuxt <span class="sep">/</span> MySQL <span class="sep">/</span> Laravel <span class="sep">/</span> GO lang <span class="sep">/</span> django <span class="sep">/</span> Python
+                                </p>
+                            </div>
+
+                            <div class="stack-entry">
+                                <h3 class="stack-entry-title">Mobile</h3>
+                                <p class="stack-entry-items">
+                                    Swift <span class="sep">/</span> Kotlin <span class="sep">/</span> Alamofire <span class="sep">/</span> Firebase <span class="sep">/</span> CoreData <span class="sep">/</span> Room <span class="sep">/</span> Realm <span class="sep">/</span> Coroutine <span class="sep">/</span> RxJava <span class="sep">/</span> RxSwift <span class="sep">/</span> Unit Test <span class="sep">/</span> Navigation
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="discipline-column">
+                        <ul class="discipline-links">
+                            <li><a href="#" class="discipline-item">iOS development <span class="chevron">›</span></a></li>
+                            <li><a href="#" class="discipline-item">Android development <span class="chevron">›</span></a></li>
+                            <li><a href="#" class="discipline-item">Web development <span class="chevron">›</span></a></li>
+                            <li><a href="#" class="discipline-item">UI/UX design <span class="chevron">›</span></a></li>
+                            <li><a href="#" class="discipline-item">Testing <span class="chevron">›</span></a></li>
+                            <li><a href="#" class="discipline-item">Launch <span class="chevron">›</span></a></li>
+                            <li><a href="#" class="discipline-item">IT consulting <span class="chevron">›</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="portfolio-band" id="cases">
+            <div class="portfolio-stage">
+                <div class="sectors-block">
+                    <h2 class="sectors-heading">
+                        Developed more than <span class="accent-word">100</span><br class="desktop-br"> projects in <span class="accent-word">15</span> industries
+                    </h2>
+
+                    <ul class="sectors-matrix">
+                        <li class="sector-cell">
+                            <span class="sector-icon">
+                                <img src="img/ico/social_media.svg" alt="Social media">
+                            </span>
+                            <span class="sector-label">Social media</span>
+                        </li>
+                        <li class="sector-cell">
+                            <span class="sector-icon">
+                                <img src="img/ico/fitness_and_sport.svg" alt="Fitness and sport">
+                            </span>
+                            <span class="sector-label">Fitness and sport</span>
+                        </li>
+                        <li class="sector-cell">
+                            <span class="sector-icon">
+                                <img src="img/ico/bank.svg" alt="Bank">
+                            </span>
+                            <span class="sector-label">Bank</span>
+                        </li>
+                        <li class="sector-cell">
+                            <span class="sector-icon">
+                                <img src="img/ico/construction.svg" alt="Construction">
+                            </span>
+                            <span class="sector-label">Construction</span>
+                        </li>
+                        <li class="sector-cell">
+                            <span class="sector-icon">
+                                <img src="img/ico/game_projects.svg" alt="Game projects">
+                            </span>
+                            <span class="sector-label">Game projects</span>
+                        </li>
+                        <li class="sector-cell">
+                            <span class="sector-icon">
+                                <img src="img/ico/education.svg" alt="Education">
+                            </span>
+                            <span class="sector-label">Education</span>
+                        </li>
+                        <li class="sector-cell">
+                            <span class="sector-icon">
+                                <img src="img/ico/auto_transport.svg" alt="Auto, transport">
+                            </span>
+                            <span class="sector-label">Auto, transport</span>
+                        </li>
+                        <li class="sector-cell">
+                            <span class="sector-icon">
+                                <img src="img/ico/medicine_health.svg" alt="Medicine, health">
+                            </span>
+                            <span class="sector-label">Medicine, health</span>
+                        </li>
+                        <li class="sector-cell">
+                            <span class="sector-icon">
+                                <img src="img/ico/restaurants_food_delivery.svg" alt="Restaurants, food delivery">
+                            </span>
+                            <span class="sector-label">Restaurants, food delivery</span>
+                        </li>
+                        <li class="sector-cell">
+                            <span class="sector-icon">
+                                <img src="img/ico/marketplaces.svg" alt="Marketplaces">
+                            </span>
+                            <span class="sector-label">Marketplaces</span>
+                        </li>
+                        <li class="sector-cell">
+                            <span class="sector-icon">
+                                <img src="img/ico/ar_technology.svg" alt="AR technology">
+                            </span>
+                            <span class="sector-label">AR technology</span>
+                        </li>
+                        <li class="sector-cell">
+                            <span class="sector-icon">
+                                <img src="img/ico/tv_series.svg" alt="TV series">
+                            </span>
+                            <span class="sector-label">TV series</span>
+                        </li>
+                        <li class="sector-cell">
+                            <span class="sector-icon">
+                                <img src="img/ico/startups.svg" alt="Startups">
+                            </span>
+                            <span class="sector-label">Startups</span>
+                        </li>
+                        <li class="sector-cell">
+                            <span class="sector-icon">
+                                <img src="img/ico/religion.svg" alt="Religion">
+                            </span>
+                            <span class="sector-label">Religion</span>
+                        </li>
+                        <li class="sector-cell">
+                            <span class="sector-icon">
+                                <img src="img/ico/online_cources.svg" alt="Online cources">
+                            </span>
+                            <span class="sector-label">Online cources</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="showcase-block">
+                    <div class="showcase-header">
+                        <h2 class="showcase-title">Projects we are proud of</h2>
+                        <p class="showcase-subtitle">Our software development company is truly proud of the wonderful clients we have worked with. We enjoy a long-term partnership</p>
+                    </div>
+
+                    <div class="showcase-grid">
+                        <div class="showcase-tabs" role="tablist">
+                            <button type="button" class="showcase-tab is-active" data-case="iteka">I-teka</button>
+                            <button type="button" class="showcase-tab" data-case="dauletten">Dauletten</button>
+                            <button type="button" class="showcase-tab" data-case="gurubosch">Guru Bosch</button>
+                            <button type="button" class="showcase-tab" data-case="santo">Santo</button>
+                            <button type="button" class="showcase-tab" data-case="homecredit">Home Credit Bank</button>
+                            <button type="button" class="showcase-tab" data-case="bipartners">BI Partners</button>
+                            <button type="button" class="showcase-tab" data-case="europharma">Europharma</button>
+                        </div>
+
+                        <a href="#discuss" class="showcase-archive-btn">View 100 more projects</a>
+
+                        <div class="case-summary">
+                            <h3 class="case-name" id="caseTitle">I-teka</h3>
+                            <p class="case-overview" id="caseDesc">The application is designed to search for drugs by availability in pharmacies in cities. During quarantine, the application helped many people, which gives more value.</p>
+                        </div>
+
+                        <div class="case-specs">
+                            <p class="case-scope" id="caseTags">
+                                Business analysis <span class="sep">/</span> iOS <span class="sep">/</span> Android <span class="sep">/</span> QA <span class="sep">/</span> UI/UX Design
+                            </p>
+
+                            <div class="case-attributes">
+                                <div class="case-attribute">
+                                    <img src="img/ico/place.svg" alt="Location">
+                                    <span id="caseCountry">Kazakhstan</span>
+                                </div>
+                                <div class="case-attribute">
+                                    <img src="img/ico/work_case.svg" alt="Industry">
+                                    <span id="caseIndustry">Medicine</span>
+                                </div>
+                            </div>
+
+                            <div class="case-metrics">
+                                <div class="case-metric">
+                                    <span class="case-metric-num" id="caseGrowth">400%</span>
+                                    <span class="case-metric-caption">User Growth</span>
+                                </div>
+                                <div class="case-metric">
+                                    <span class="case-metric-num" id="caseUsers">+ 200 000</span>
+                                    <span class="case-metric-caption">Active Users</span>
+                                </div>
+                            </div>
+
+                            <div class="case-badges">
+                                <a href="#" class="store-badge">
+                                    <img src="img/get_it_on/app_store.png" alt="App Store">
+                                </a>
+                                <a href="#" class="store-badge">
+                                    <img src="img/get_it_on/google_play.png" alt="Google Play">
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="case-preview">
+                            <img src="img/i-teka/i-teka.png" alt="I-teka application">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="discovery-band" id="discuss">
+            <div class="discovery-stage">
+                <img class="band-watermark" src="img/all-in-one/Frame 108.png" alt="" aria-hidden="true">
+
+                <div class="discovery-grid">
+                    <div class="discovery-pitch">
+                        <h2 class="discovery-heading">Let's discuss<br>Your project</h2>
+                        <p class="discovery-copy">Let's figure out how to create an effective application, its cost and terms of its development</p>
+                    </div>
+
+                    <div class="discovery-card">
+                        <form class="discovery-form" action="#">
+                            <div class="discovery-row">
+                                <div class="field-block discovery-input">
+                                    <label for="discoveryTelInput">Best phone number</label>
+                                    <div class="phone-input-shell">
+                                        <span class="region-badge">🇰🇿</span>
+                                        <input type="tel" id="discoveryTelInput" name="phone" placeholder="+7 (702) 517-11-98">
+                                    </div>
+                                </div>
+
+                                <div class="field-block discovery-input">
+                                    <label for="discoveryNameInput">Full name</label>
+                                    <input type="text" id="discoveryNameInput" name="fullname" placeholder="Иван Иванов">
+                                </div>
+                            </div>
+
+                            <button type="submit" class="discovery-submit">Discuss the project</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="workflow-band">
+            <div class="workflow-stage">
+                <h2 class="workflow-heading">Application Development Stages</h2>
+
+                <div class="workflow-matrix">
+                    <article class="phase-tile">
+                        <div class="phase-tile-top">
+                            <img src="img/ico/analysis.svg" alt="Analysis">
+                            <h3 class="phase-tile-title">Analysis</h3>
+                        </div>
+                        <p class="phase-tile-text">We write technical specifications for development, taking into account the business processes and technologies of the customer and the needs of users.</p>
+                        <span class="phase-tile-index" aria-hidden="true">1</span>
+                    </article>
+
+                    <article class="phase-tile">
+                        <div class="phase-tile-top">
+                            <img src="img/ico/design.svg" alt="Design">
+                            <h3 class="phase-tile-title">Design</h3>
+                        </div>
+                        <p class="phase-tile-text">We adapt the customer's corporate identity to the platform guidelines. We draw convenient and understandable interfaces.</p>
+                        <span class="phase-tile-index" aria-hidden="true">2</span>
+                    </article>
+
+                    <article class="phase-tile">
+                        <div class="phase-tile-top">
+                            <img src="img/ico/development.svg" alt="Development">
+                            <h3 class="phase-tile-title">Development</h3>
+                        </div>
+                        <p class="phase-tile-text">We create an extensible architecture, write clean and stable code. We integrate with customer technologies.</p>
+                        <span class="phase-tile-index" aria-hidden="true">3</span>
+                    </article>
+
+                    <article class="phase-tile">
+                        <div class="phase-tile-top">
+                            <img src="img/ico/testing.svg" alt="Testing">
+                            <h3 class="phase-tile-title">Testing</h3>
+                        </div>
+                        <p class="phase-tile-text">We carry out functional testing and do bug fixes. We adapt the application to different phone resolutions</p>
+                        <span class="phase-tile-index" aria-hidden="true">4</span>
+                    </article>
+
+                    <article class="phase-tile">
+                        <div class="phase-tile-top">
+                            <img src="img/ico/launching.svg" alt="Launching">
+                            <h3 class="phase-tile-title">Launching</h3>
+                        </div>
+                        <p class="phase-tile-text">We design the application page and publish it in the App Store and Google Play stores.</p>
+                        <span class="phase-tile-index" aria-hidden="true">5</span>
+                    </article>
+
+                    <article class="phase-tile">
+                        <div class="phase-tile-top">
+                            <img src="img/ico/support.svg" alt="Support">
+                            <h3 class="phase-tile-title">Support</h3>
+                        </div>
+                        <p class="phase-tile-text">We monitor the stability of the application, update it for new devices and versions of iOS and Android.</p>
+                        <span class="phase-tile-index" aria-hidden="true">6</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="people-band" id="team">
+            <div class="people-stage">
+                <div class="people-grid">
+                    <div class="people-info">
+                        <h2 class="people-heading">Our team</h2>
+                        <p class="people-summary">Thousand is a full-cycle digital production company with its own product analytics, design, web and mobile development.</p>
+
+                        <div class="people-kpis">
+                            <div class="people-kpi">
+                                <span class="people-kpi-value">28</span>
+                                <span class="people-kpi-label">team members</span>
+                            </div>
+                            <div class="people-kpi">
+                                <span class="people-kpi-value">+100</span>
+                                <span class="people-kpi-label">projects</span>
+                            </div>
+                            <div class="people-kpi">
+                                <span class="people-kpi-value">7 years</span>
+                                <span class="people-kpi-label">in IT sphere</span>
+                            </div>
+                        </div>
+
+                        <p class="people-note">All the necessary specialists - from a designer to a tester - are on our staff. We hire the best specialists in the market. It's expensive but worth it</p>
+                    </div>
+
+                    <div class="people-reel">
+                        <img class="people-reel-glow" src="img/all-in-one/IMG_6115.png" alt="" aria-hidden="true">
+                        <div class="people-player">
+                            <img class="people-still" src="img/our_team/our_team.jpg" alt="Our team">
+                            <button type="button" class="people-play-trigger" aria-label="Воспроизвести видео о команде">
+                                <img src="img/all-in-one/play_36.svg" alt="" aria-hidden="true">
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="guide-band">
+            <div class="guide-stage">
+                <img class="guide-watermark" src="img/all-in-one/Frame 108.png" alt="" aria-hidden="true">
+
+                <div class="guide-grid">
+                    <div class="guide-column">
+                        <h2 class="guide-heading">Get the book for free by leaving your contacts</h2>
+
+                        <div class="guide-card">
+                            <form class="guide-form" action="#">
+                                <div class="guide-fields">
+                                    <div class="field-block guide-field">
+                                        <label for="guideTelInput">Phone number</label>
+                                        <div class="phone-input-shell">
+                                            <span class="region-badge">🇰🇿</span>
+                                            <input type="tel" id="guideTelInput" name="phone" placeholder="+7 (111) 111-11-11">
+                                        </div>
+                                    </div>
+
+                                    <div class="field-block guide-field">
+                                        <label for="guideNameInput" class="visually-hidden-label">Full name</label>
+                                        <input type="text" id="guideNameInput" name="fullname" placeholder="Your full name">
+                                    </div>
+
+                                    <div class="field-block guide-field guide-field-wide">
+                                        <label for="guideEmailInput">email</label>
+                                        <input type="email" id="guideEmailInput" name="email" placeholder="mail@mail.com">
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="guide-submit">Send me ebook to my mail</button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <div class="guide-visual">
+                        <img src="img/book/book.png" alt="10 ошибок при разработке мобильных приложений">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="questions-band" id="faq">
+            <div class="questions-stage">
+                <h2 class="questions-heading">FAQ</h2>
+
+                <div class="questions-columns">
+                    <div class="questions-column questions-column-left">
+                        <div class="accordion-entry">
+                            <button type="button" class="accordion-trigger" aria-expanded="false">
+                                <span class="accordion-title">What is the cost of a mobile application?</span>
+                                <span class="accordion-marker" aria-hidden="true">
+                                    <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M19.5 19.5V28.5C19.5 29.3284 18.8284 30 18 30C17.1716 30 16.5 29.3284 16.5 28.5V19.5H7.5C6.67157 19.5 6 18.8284 6 18C6 17.1716 6.67157 16.5 7.5 16.5H16.5V7.5C16.5 6.67157 17.1716 6 18 6C18.8284 6 19.5 6.67157 19.5 7.5V16.5H28.5C29.3284 16.5 30 17.1716 30 18C30 18.8284 29.3284 19.5 28.5 19.5H19.5Z" fill="currentColor"/>
+                                    </svg>
+                                </span>
+                            </button>
+                            <div class="accordion-panel">
+                                <p>The final cost depends on the complexity of functionality, number of platforms (iOS, Android, Web), custom design requirements, and third-party integrations. After a brief consultation we prepare a detailed estimate.</p>
+                            </div>
+                        </div>
+
+                        <div class="accordion-entry">
+                            <button type="button" class="accordion-trigger" aria-expanded="false">
+                                <span class="accordion-title">Do you provide a guarantee for the mobile application?</span>
+                                <span class="accordion-marker" aria-hidden="true">
+                                    <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M19.5 19.5V28.5C19.5 29.3284 18.8284 30 18 30C17.1716 30 16.5 29.3284 16.5 28.5V19.5H7.5C6.67157 19.5 6 18.8284 6 18C6 17.1716 6.67157 16.5 7.5 16.5H16.5V7.5C16.5 6.67157 17.1716 6 18 6C18.8284 6 19.5 6.67157 19.5 7.5V16.5H28.5C29.3284 16.5 30 17.1716 30 18C30 18.8284 29.3284 19.5 28.5 19.5H19.5Z" fill="currentColor"/>
+                                    </svg>
+                                </span>
+                            </button>
+                            <div class="accordion-panel">
+                                <p>Yes, we provide a warranty period after release during which we fix any discovered technical issues free of charge and ensure stable operation across supported devices.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="questions-column questions-column-right">
+                        <div class="accordion-entry is-expanded">
+                            <button type="button" class="accordion-trigger" aria-expanded="true">
+                                <span class="accordion-title">How long will development take?</span>
+                                <span class="accordion-marker" aria-hidden="true">
+                                    <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M19.5 19.5V28.5C19.5 29.3284 18.8284 30 18 30C17.1716 30 16.5 29.3284 16.5 28.5V19.5H7.5C6.67157 19.5 6 18.8284 6 18C6 17.1716 6.67157 16.5 7.5 16.5H16.5V7.5C16.5 6.67157 17.1716 6 18 6C18.8284 6 19.5 6.67157 19.5 7.5V16.5H28.5C29.3284 16.5 30 17.1716 30 18C30 18.8284 29.3284 19.5 28.5 19.5H19.5Z" fill="currentColor"/>
+                                    </svg>
+                                </span>
+                            </button>
+                            <div class="accordion-panel">
+                                <p>Development terms directly depend on the requirements for the mobile application, the characteristics of the company, as well as the wishes of the customer.</p>
+                                <p>Average development time from start to finished application:<br>Medium projects up to <strong>3 months.</strong><br>Large projects about <strong>4-6 months.</strong><br>To get a more accurate estimate of the project completion time, it is necessary to determine the main task of the application, think over its logic and functionality.</p>
+                            </div>
+                        </div>
+
+                        <div class="accordion-entry">
+                            <button type="button" class="accordion-trigger" aria-expanded="false">
+                                <span class="accordion-title">I will not tell my idea, do you guarantee confidentiality?</span>
+                                <span class="accordion-marker" aria-hidden="true">
+                                    <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M19.5 19.5V28.5C19.5 29.3284 18.8284 30 18 30C17.1716 30 16.5 29.3284 16.5 28.5V19.5H7.5C6.67157 19.5 6 18.8284 6 18C6 17.1716 6.67157 16.5 7.5 16.5H16.5V7.5C16.5 6.67157 17.1716 6 18 6C18.8284 6 19.5 6.67157 19.5 7.5V16.5H28.5C29.3284 16.5 30 17.1716 30 18C30 18.8284 29.3284 19.5 28.5 19.5H19.5Z" fill="currentColor"/>
+                                    </svg>
+                                </span>
+                            </button>
+                            <div class="accordion-panel">
+                                <p>Yes, we sign a non-disclosure agreement (NDA) before any project discussion, so your idea, documentation, and business data stay strictly confidential.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
     </main>
-    <!--Podval-->
-    <footer>
-        <!--zagolovok footer-->
-        <h3>Связь с нами </h3>
-        <p>Мы всегда рады вашей жертве</p>
-        <hr>
-        <!--kontakt-->
-        <ul>
-            <li>Продажа души</li>
-            <li>+79666666666</li>
-            <li>Anticrist@godlox.devilrulit.ru</li>
-        </ul>
 
-        <p>Все права защищены</p>
-    </footer>
+    <div class="footer-band" id="contacts">
+        <div class="footer-stage">
+            <footer class="bottom-panel">
+                <h3 class="bottom-brand">IT WEBSITE</h3>
+
+                <div class="bottom-contacts">
+                    <div class="bottom-contact">
+                        <div class="bottom-contact-heading">
+                            <img src="img/footer/footer_phone.svg" alt="Phone">
+                            <span class="contact-caption">Contact nums</span>
+                        </div>
+                        <span class="contact-data"><a href="tel:+77783959026">+7 (778) 395 90 26</a></span>
+                    </div>
+
+                    <div class="bottom-contact">
+                        <div class="bottom-contact-heading">
+                            <img src="img/footer/footer_mail.svg" alt="Mail">
+                            <span class="contact-caption">Post</span>
+                        </div>
+                        <span class="contact-data"><a href="mailto:mail@mail.com">mail@mail.com</a></span>
+                    </div>
+
+                    <div class="bottom-contact">
+                        <div class="bottom-contact-heading">
+                            <img src="img/footer/footer_address.svg" alt="Address">
+                            <span class="contact-caption">Adress</span>
+                        </div>
+                        <span class="contact-data">City city, steet st. 90</span>
+                    </div>
+
+                    <div class="bottom-contact">
+                        <div class="bottom-contact-heading">
+                            <img src="img/footer/footer_leave_a_request.svg" alt="Leave a request">
+                            <span class="contact-caption">Leave a request</span>
+                        </div>
+                        <span class="contact-data"><a href="#discuss">Leave a request</a></span>
+                    </div>
+                </div>
+
+                <div class="bottom-meta">
+                    <img src="img/footer/footer_work_throughout_world.svg" alt="Globe">
+                    <span>We work throughout world</span>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <script>
+        const menuOpenTrigger = document.querySelector('.drawer-trigger');
+        const menuCloseTrigger = document.querySelector('.nav-drawer-dismiss');
+        const drawerLayer = document.querySelector('.nav-drawer');
+        const drawerAnchors = document.querySelectorAll('.drawer-nav-list a');
+
+        menuOpenTrigger.addEventListener('click', () => {
+            drawerLayer.classList.add('is-open');
+            document.body.style.overflow = 'hidden';
+        });
+
+        menuCloseTrigger.addEventListener('click', () => {
+            drawerLayer.classList.remove('is-open');
+            document.body.style.overflow = '';
+        });
+
+        drawerAnchors.forEach(anchor => {
+            anchor.addEventListener('click', () => {
+                drawerLayer.classList.remove('is-open');
+                document.body.style.overflow = '';
+            });
+        });
+
+        const caseCatalog = {
+            iteka: {
+                title: 'I-teka',
+                desc: 'The application is designed to search for drugs by availability in pharmacies in cities. During quarantine, the application helped many people, which gives more value.',
+                tags: ['Business analysis', 'iOS', 'Android', 'QA', 'UI/UX Design'],
+                country: 'Kazakhstan',
+                industry: 'Medicine',
+                growth: '400%',
+                users: '+ 200 000'
+            },
+            dauletten: {
+                title: 'Dauletten',
+                desc: 'A mobile platform for personal finance tracking, educational content and community engagement for thousands of daily subscribers.',
+                tags: ['Business analysis', 'iOS', 'Android', 'Backend', 'UI/UX Design'],
+                country: 'Kazakhstan',
+                industry: 'Education',
+                growth: '320%',
+                users: '+ 150 000'
+            },
+            gurubosch: {
+                title: 'Guru Bosch',
+                desc: 'Digital service ecosystem for automotive equipment diagnostics, warranty registration and fast dealer support across regions.',
+                tags: ['Web', 'iOS', 'Android', 'QA', 'UI/UX Design'],
+                country: 'Kazakhstan',
+                industry: 'Auto, transport',
+                growth: '210%',
+                users: '+ 85 000'
+            },
+            santo: {
+                title: 'Santo',
+                desc: 'Corporate mobile solution for pharmaceutical distribution, product catalog browsing and automated order processing for clinics.',
+                tags: ['Business analysis', 'iOS', 'Android', 'QA'],
+                country: 'Kazakhstan',
+                industry: 'Medicine',
+                growth: '180%',
+                users: '+ 60 000'
+            },
+            homecredit: {
+                title: 'Home Credit Bank',
+                desc: 'Fast and secure mobile banking features for loan management, instant transfers and personalized financial services.',
+                tags: ['iOS', 'Android', 'QA', 'Security', 'UI/UX Design'],
+                country: 'Kazakhstan',
+                industry: 'Bank',
+                growth: '260%',
+                users: '+ 500 000'
+            },
+            bipartners: {
+                title: 'BI Partners',
+                desc: 'Real estate partner portal and mobile app streamlining property selection, documentation and client communication.',
+                tags: ['Web', 'iOS', 'Android', 'UI/UX Design'],
+                country: 'Kazakhstan',
+                industry: 'Construction',
+                growth: '195%',
+                users: '+ 90 000'
+            },
+            europharma: {
+                title: 'Europharma',
+                desc: 'Omnichannel pharmacy marketplace with quick medicine delivery, loyalty program integration and 24/7 pharmacist consultation.',
+                tags: ['Business analysis', 'iOS', 'Android', 'Web', 'QA'],
+                country: 'Kazakhstan',
+                industry: 'Medicine',
+                growth: '350%',
+                users: '+ 300 000'
+            }
+        };
+
+        const caseButtons = document.querySelectorAll('.showcase-tab');
+        const caseTitleEl = document.getElementById('caseTitle');
+        const caseDescEl = document.getElementById('caseDesc');
+        const caseTagsEl = document.getElementById('caseTags');
+        const caseCountryEl = document.getElementById('caseCountry');
+        const caseIndustryEl = document.getElementById('caseIndustry');
+        const caseGrowthEl = document.getElementById('caseGrowth');
+        const caseUsersEl = document.getElementById('caseUsers');
+
+        caseButtons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const slug = btn.dataset.case;
+                const entry = caseCatalog[slug];
+                if (!entry) return;
+
+                caseButtons.forEach(item => item.classList.remove('is-active'));
+                btn.classList.add('is-active');
+
+                caseTitleEl.textContent = entry.title;
+                caseDescEl.textContent = entry.desc;
+                caseTagsEl.innerHTML = entry.tags.join(' <span class="sep">/</span> ');
+                caseCountryEl.textContent = entry.country;
+                caseIndustryEl.textContent = entry.industry;
+                caseGrowthEl.textContent = entry.growth;
+                caseUsersEl.textContent = entry.users;
+            });
+        });
+
+        const accordionTriggers = document.querySelectorAll('.accordion-trigger');
+
+        accordionTriggers.forEach(trigger => {
+            trigger.addEventListener('click', () => {
+                const entry = trigger.closest('.accordion-entry');
+                const expanded = entry.classList.toggle('is-expanded');
+                trigger.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+            });
+        });
+    </script>
 
 </body>
 </html>
