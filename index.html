@@ -1,122 +1,146 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Porta Umbrarum — Лабораторная 6</title>
-    <link rel="stylesheet" href="src/assets/styles/style.css">
+    <link rel="stylesheet" href="src/style/style.css">
+    <title>IT WEBSITE</title>
 </head>
 <body>
+    <header class="site-header">
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="burger-btn" aria-label="Open menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
 
-    <header class="shapka">
-        <div class="shapka-vnutri">
-            <a href="index.html" class="logotip-ssylka">
-                <span>Porta Umbrarum</span>
-            </a>
+        <a href="index.html" class="header-logo">IT WEBSITE</a>
 
-            <nav class="menyu">
-                <ul>
-                    <li><a href="#pervy-ekran">Старт</a></li>
-                    <li><a href="#vtoroy-ekran">Цикл</a></li>
-                    <li><a href="contacts.html">Контакты</a></li>
+        <div class="header-menu">
+            <label for="menu-toggle" class="menu-close" aria-label="Close menu">&times;</label>
+            <a href="index.html" class="mobile-menu-logo">IT WEBSITE</a>
+            <nav class="header-navigation" aria-label="Primary">
+                <ul class="nav-list">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#stack">Media</a></li>
+                    <li><a href="#stack">Cases</a></li>
+                    <li><a href="#callback">FAQ</a></li>
+                    <li><a href="#contacts">Contacts</a></li>
                 </ul>
             </nav>
+            <div class="mobile-menu-contacts">
+                <a href="tel:+71111111111">
+                    <img src="src/img/phone.svg" alt="Phone">
+                    <span>+7 (111) 111-11-11</span>
+                </a>
+                <a href="mailto:company@mail.com">
+                    <img src="src/img/mail.svg" alt="Mail">
+                    <span>company@mail.com</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="header-contacts">
+            <a href="tel:+71111111111" class="header-phone">
+                <img src="src/img/phone.svg" alt="Phone">
+                <span>+7 (111) 111-11-11</span>
+            </a>
+            <a href="mailto:company@mail.com" class="header-mail">
+                <img src="src/img/mail.svg" alt="Mail">
+                <span>company@mail.com</span>
+            </a>
         </div>
     </header>
 
-    <main class="glavny-blok">
+    <main>
+        <section class="hero-section">
+            <div class="component-hero-section">
+                <h1>Development of <span>mobile applications</span> and <span>web services</span> of any complexity</h1>
+                <p>We create mobile applications for iOS that transfer your business to mobile applications of your customers' devices</p>
+            </div>
 
-        <section class="pervy-ekran" id="pervy-ekran">
-            <div class="setka-pervogo">
-                <div class="levy-blok">
-                    <h1>Porta Umbrarum Magna</h1>
-                    <p>Знания, стертые из истории. Реликвии, погребенные под пеплом веков. Открываем доступ к тому, что официальный мир объявил опасным мифом.</p>
+            <div class="call-back-section" id="callback">
+                <form class="callback-form" action="#">
+                    <p class="form-title">Leave your contacts and we will call you back within 30 minutes</p>
+                    <label for="phone">Phone number</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+7 (111) 111-11-11" required>
+                    <label for="fullname">Full name</label>
+                    <input type="text" id="fullname" name="fullname" autocomplete="name" placeholder="Full name" required>
+                    <button type="submit">Get consultation</button>
+                </form>
+            </div>
 
-                    <form action="#" method="post" class="forma-zayavki">
-                        <p class="forma-podpis">Оставьте контакты, и мы вызовем вас за 30 минут</p>
-
-                        <div class="pole">
-                            <label for="phone">Телефон</label>
-                            <input type="tel" id="phone" name="phone" placeholder="+79666666666">
-                        </div>
-
-                        <div class="pole">
-                            <label for="name">Имя</label>
-                            <input type="text" id="name" name="name" placeholder="Введите имя">
-                        </div>
-
-                        <button type="submit" class="knopka">Отправить</button>
-                    </form>
-                </div>
-
-                <div class="pravy-blok">
-                    <div class="ekrany-okno">
-                        <div class="ekrany-naklon">
-                            <div class="kolonka-lenta kol-vverh">
-                                <img src="src/assets/img/column-left.webp" alt="Левая колонка экранов">
-                                <img src="src/assets/img/column-left.webp" alt="" aria-hidden="true">
-                            </div>
-
-                            <div class="kolonka-lenta kol-vniz">
-                                <img src="src/assets/img/column-right.webp" alt="Правая колонка экранов">
-                                <img src="src/assets/img/column-right.webp" alt="" aria-hidden="true">
-                            </div>
-                        </div>
+            <div class="hero-gallery" aria-hidden="true">
+                <div class="hero-gallery__inner">
+                    <div class="hero-gallery__track hero-gallery__track--up">
+                        <img src="src/img/column-left.webp" alt="">
+                        <img src="src/img/column-left.webp" alt="">
+                    </div>
+                    <div class="hero-gallery__track hero-gallery__track--down">
+                        <img src="src/img/column-right.webp" alt="">
+                        <img src="src/img/column-right.webp" alt="">
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="vtoroy-ekran" id="vtoroy-ekran">
-            <div class="setka-vtorogo">
-                <div class="cikl-opisanie">
-                    <h2>Mercatus Tenebris Aeternus</h2>
-                    <p>Полный цикл создания: от древнего замысла и архитектуры до запуска и поддержки.</p>
-
-                    <div class="cikl-podblok">
-                        <h3>Arcana Mortis Mercatus</h3>
-                        <p>Оккультные артефакты и темные знания для избранных служителей бездны.</p>
-                    </div>
-
-                    <div class="cikl-podblok">
-                        <h3>Cultus Mortis Antiquus</h3>
-                        <p>Запретные реликвии древности ждут тех, кто не боится тьмы.</p>
-                    </div>
-                </div>
-
-                <div class="cikl-spisok">
-                    <h3>Направления работы</h3>
-                    <ul class="napravleniya-spisok">
-                        <li>iOS разработка</li>
-                        <li>Android разработка</li>
-                        <li>Веб-разработка</li>
-                        <li>UI/UX дизайн</li>
-                        <li>Тестирование</li>
-                        <li>Аналитика</li>
-                        <li>Консалтинг</li>
-                    </ul>
-                </div>
+        <section class="content-section" id="stack">
+            <div class="our-stack-content">
+                <h2>Full development cycle</h2>
+                <p>We use proven technologies</p>
+                <h3>Web</h3>
+                <p>PHP / Javascript / Node.JS / Web Socket / Socket.io / Vue.js / Nuxt / MySQL / Laravel / GO lang / django / Python</p>
+                <h3>Mobile</h3>
+                <p>Swift / Kotlin / Alamofire / Firebase / CoreData / Room / Realm / Coroutine / RxJava / RxSwift / Unit Test / Navigation</p>
+            </div>
+            <div class="services-link" id="services">
+                <div class="service-item"><a href="#callback">iOS development</a></div>
+                <div class="service-item"><a href="#callback">Android development</a></div>
+                <div class="service-item"><a href="#callback">Web development</a></div>
+                <div class="service-item"><a href="#callback">UI/UX design</a></div>
+                <div class="service-item"><a href="#callback">Testing</a></div>
+                <div class="service-item"><a href="#callback">Launch</a></div>
+                <div class="service-item"><a href="#callback">IT consulting</a></div>
             </div>
         </section>
-
     </main>
 
-    <footer class="podval">
-        <div class="podval-vnutri">
-            <div class="podval-tekst">
-                <h3>Связь с нами</h3>
-                <p>Мы всегда рады вашей жертве</p>
-            </div>
-
-            <ul class="kontakty-spisok">
-                <li>Продажа души</li>
-                <li>+79666666666</li>
-                <li>Anticrist@godlox.devilrulit.ru</li>
-            </ul>
-
-            <p class="prava">Все права защищены</p>
-        </div>
+    <footer id="contacts">
+        <h2>IT WEBSITE</h2>
+        <ul class="footer-contacts">
+            <li>
+                <div class="footer-label">
+                    <img src="src/img/footer_phone.svg" alt="Phone">
+                    <span>Phone numbers</span>
+                </div>
+                <a href="tel:+77783959026">+7 (778) 395 90 26</a>
+            </li>
+            <li>
+                <div class="footer-label">
+                    <img src="src/img/footer_mail.svg" alt="Mail">
+                    <span>Post</span>
+                </div>
+                <a href="mailto:mail@mail.com">mail@mail.com</a>
+            </li>
+            <li>
+                <div class="footer-label">
+                    <img src="src/img/footer_address.svg" alt="Address">
+                    <span>Address</span>
+                </div>
+                <span class="footer-value">City city, street st. 90</span>
+            </li>
+            <li>
+                <div class="footer-label">
+                    <img src="src/img/document_outline_24.png" alt="Request">
+                    <span>Leave a request</span>
+                </div>
+                <a href="#callback">Leave a request</a>
+            </li>
+        </ul>
+        <p class="footer-bottom">
+            <img src="src/img/Vector.png" alt="">We work throughout world
+        </p>
     </footer>
-
 </body>
 </html>
