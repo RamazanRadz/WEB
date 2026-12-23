@@ -1,118 +1,132 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Porta Umbrarum — Практика 5</title>
-    <link rel="stylesheet" href="src/assets/styles/style.css">
+    <link rel="stylesheet" href="src/style/style.css">
+    <title>IT WEBSITE</title>
 </head>
 <body>
+    <header class="topbar">
+        <input type="checkbox" id="nav-drawer-toggle" class="drawer-checkbox">
+        <label for="nav-drawer-toggle" class="drawer-trigger" aria-label="Open menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
 
-    <header class="shapka">
-        <div class="shapka-vnutri">
-            <a href="index.html" class="logotip-ssylka">
-                <img src="logo.png" alt="Логотип" width="36" height="36" class="logotip-kartinka">
-                <span>Porta Umbrarum</span>
-            </a>
+        <a href="index.html" class="brand-mark">IT WEBSITE</a>
 
-            <nav class="menyu">
-                <ul>
-                    <li><a href="#pervy-ekran">Старт</a></li>
-                    <li><a href="#vtoroy-ekran">Цикл</a></li>
-                    <li><a href="contacts.html">Контакты</a></li>
+        <div class="drawer-panel">
+            <label for="nav-drawer-toggle" class="drawer-dismiss" aria-label="Close menu">&times;</label>
+            <a href="index.html" class="drawer-brand">IT WEBSITE</a>
+            <nav class="drawer-nav">
+                <ul class="menu-items">
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Media</a></li>
+                    <li><a href="#">Cases</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contacts</a></li>
                 </ul>
             </nav>
+            <div class="drawer-contacts">
+                <a href="tel:+71111111111">
+                    <img src="src/img/phone.svg" alt="Phone">
+                    <span>+7 (111) 111-11-11</span>
+                </a>
+                <a href="mailto:company@mail.com">
+                    <img src="src/img/mail.svg" alt="Mail">
+                    <span>company@mail.com</span>
+                </a>
+            </div>
+        </div>
+
+        <div class="topbar-contacts">
+            <a href="tel:+71111111111" class="topbar-tel">
+                <img src="src/img/phone.svg" alt="Phone">
+                <span>+7 (111) 111-11-11</span>
+            </a>
+            <a href="mailto:company@mail.com" class="topbar-email">
+                <img src="src/img/mail.svg" alt="Mail">
+                <span>company@mail.com</span>
+            </a>
         </div>
     </header>
 
-    <!-- osnovnoi kontent -->
-    <main class="glavny-blok">
-
-        <!-- 1 ekran -->
-        <section class="pervy-ekran" id="pervy-ekran">
-            <div class="setka-pervogo">
-                <div class="levy-blok">
-                    <h1>Porta Umbrarum Magna</h1>
-                    <p>Знания, стертые из истории. Реликвии, погребенные под пеплом веков. Открываем доступ к тому, что официальный мир объявил опасным мифом.</p>
-
-                    <form action="#" method="post" class="forma-zayavki">
-                        <p class="forma-podpis">Оставьте контакты, и мы вызовем вас за 30 минут</p>
-                        <div class="pole">
-                            <label for="phone">Телефон</label>
-                            <input type="tel" id="phone" name="phone" placeholder="+79666666666">
-                        </div>
-
-                        <div class="pole">
-                            <label for="name">Имя</label>
-                            <input type="text" id="name" name="name" placeholder="Введите имя">
-                        </div>
-
-                        <button type="submit" class="knopka">Отправить</button>
-                    </form>
-                </div>
-
-                <div class="pravy-blok">
-                    <div class="kartochka">
-                        <h2>Экраны бездны</h2>
-                        <p>Прикоснитесь к наследию древних богов и переступите порог неизведанного.</p>
-                        <img src="logo.png" alt="Превью раздела" width="220" height="160" class="kartochka-kartinka">
-                    </div>
-                </div>
+    <main>
+        <section class="banner-block">
+            <div class="banner-copy">
+                <h1>Development of <span>mobile applications</span> and <span>web services</span> of any complexity</h1>
+                <p>We create mobile applications for iOS that transfer your business to mobile applications of your customers' devices</p>
+            </div>
+            <div class="lead-card">
+                <form class="lead-form" action="#">
+                    <p class="lead-heading">Leave your contacts and we will call you back within 30 minutes</p>
+                    <label for="client-phone">Phone number</label>
+                    <input type="tel" id="client-phone" name="client-phone" placeholder="+7 (111) 111-11-11" required>
+                    <label for="client-name">Full name</label>
+                    <input type="text" id="client-name" name="client-name" placeholder="Full name" required>
+                    <button type="submit">Get consultation</button>
+                </form>
             </div>
         </section>
 
-        <!-- vtoroi ekran: polnyi c -->
-        <section class="vtoroy-ekran" id="vtoroy-ekran">
-            <div class="setka-vtorogo">
-                <div class="cikl-opisanie">
-                    <h2>Mercatus Tenebris Aeternus</h2>
-                    <p>Полный цикл создания: от древнего замысла и архитектуры до запуска и поддержки.</p>
-
-                    <div class="cikl-podblok">
-                        <h3>Arcana Mortis Mercatus</h3>
-                        <p>Оккультные артефакты и темные знания для избранных служителей бездны.</p>
-                    </div>
-
-                    <div class="cikl-podblok">
-                        <h3>Cultus Mortis Antiquus</h3>
-                        <p>Запретные реликвии древности ждут тех, кто не боится тьмы.</p>
-                    </div>
-                </div>
-
-                <div class="cikl-spisok">
-                    <h3>Направления работы</h3>
-                    <ul class="napravleniya-spisok">
-                        <li>iOS разработка</li>
-                        <li>Android разработка</li>
-                        <li>Веб-разработка</li>
-                        <li>UI/UX дизайн</li>
-                        <li>Тестирование</li>
-                        <li>Аналитика</li>
-                        <li>Консалтинг</li>
-                    </ul>
-                </div>
+        <section class="capabilities-block">
+            <div class="tech-summary">
+                <h2>Full development cycle</h2>
+                <p>We use proven technologies</p>
+                <h3>Web</h3>
+                <p>PHP / Javascript / Node.JS / Web Socket / Socket.io / Vue.js / Nuxt / MySQL / Laravel / GO lang / django / Python</p>
+                <h3>Mobile</h3>
+                <p>Swift / Kotlin / Alamofire / Firebase / CoreData / Room / Realm / Coroutine / RxJava / RxSwift / Unit Test / Navigation</p>
+            </div>
+            <div class="directions-list">
+                <div class="direction-entry"><a href="#">iOS development</a></div>
+                <div class="direction-entry"><a href="#">Android development</a></div>
+                <div class="direction-entry"><a href="#">Web development</a></div>
+                <div class="direction-entry"><a href="#">UI/UX design</a></div>
+                <div class="direction-entry"><a href="#">Testing</a></div>
+                <div class="direction-entry"><a href="#">Launch</a></div>
+                <div class="direction-entry"><a href="#">IT consulting</a></div>
             </div>
         </section>
-
     </main>
 
-    <!-- podval -->
-    <footer class="podval">
-        <div class="podval-vnutri">
-            <div class="podval-tekst">
-                <h3>Связь с нами</h3>
-                <p>Мы всегда рады вашей жертве</p>
-            </div>
-
-            <ul class="kontakty-spisok">
-                <li>Продажа души</li>
-                <li>+79666666666</li>
-                <li>Anticrist@godlox.devilrulit.ru</li>
-            </ul>
-
-            <p class="prava">Все права защищены</p>
-        </div>
+    <footer>
+        <h2>IT WEBSITE</h2>
+        <ul class="bottom-contacts">
+            <li>
+                <div class="bottom-caption">
+                    <img src="src/img/footer_phone.svg" alt="Phone">
+                    <span>Contact nums</span>
+                </div>
+                <a href="tel:+77783959026">+7 (778) 395 90 26</a>
+            </li>
+            <li>
+                <div class="bottom-caption">
+                    <img src="src/img/footer_mail.svg" alt="Mail">
+                    <span>Post</span>
+                </div>
+                <a href="mailto:mail@mail.com">mail@mail.com</a>
+            </li>
+            <li>
+                <div class="bottom-caption">
+                    <img src="src/img/footer_address.svg" alt="Address">
+                    <span>Adress</span>
+                </div>
+                <span class="bottom-text">City city, steet st. 90</span>
+            </li>
+            <li>
+                <div class="bottom-caption">
+                    <img src="src/img/document_outline_24.png" alt="Request">
+                    <span>Leave a request</span>
+                </div>
+                <a href="#">Leave a request</a>
+            </li>
+        </ul>
+        <p class="bottom-note">
+            <img src="src/img/Vector.png" alt="Request">We work throughout world
+        </p>
     </footer>
-
 </body>
 </html>
